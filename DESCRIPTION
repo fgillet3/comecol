@@ -1,0 +1,15 @@
+Package: comecol
+Title: Community Ecology Tools
+Version: 1.0.2
+Date: 2026-03-10
+Author: François Gillet <francois.gillet@univ-fcomte.fr>
+Maintainer: François Gillet <francois.gillet@univ-fcomte.fr>
+Description: Various useful functions for community ecology.
+Depends: vegan, agricolae, gclus, ggplot2, plyr, ggpubr
+Imports: 
+License: GPL (>= 2)
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.3
+Suggests: knitr, rmarkdown, tidyverse
+VignetteBuilder: knitr
